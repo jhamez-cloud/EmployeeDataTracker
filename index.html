@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="JamesKekeli">
+    <link rel="stylesheet" href="style.css">
+    <title>EDT</title>
+</head>
+<body>
+<h1>EMPLOYEE DATA TRACKER</h1>
+
+<table class="main-table">
+    <tr>
+        <td class="form-section">
+            <form action="" autocomplete="off" onsubmit="event.preventDefault()">
+                <div class="input-divs">
+                    <label for="fullname">Fullname</label>
+                    <input type="text" id="fullname" placeholder="John Doe">
+                </div>
+                <div class="input-divs">
+                    <label for="emp-code">Employee Code</label>
+                    <input type="text" id="emp-code" placeholder="abc-123">
+                </div>
+                <div class="input-divs">
+                    <label for="job">Job</label>
+                    <input type="text" id="job" placeholder="Secretary">
+                </div>
+                <div class="input-divs">
+                    <label for="salary">Salary</label>
+                    <input type="number" id="salary" placeholder="2000">
+                </div>
+                <div class="button-div">
+                    <button type="reset" class="reset">Clear</button>
+                    <button type="submit" class="submit">Submit</button>
+                </div>
+            </form>
+        </td>
+        <td class="table-section">
+            <table class="sub-table">
+                <thead class="table-head">
+                    <tr>
+                        <td id="td-fullname">Fullname</td>
+                        <td id="td-emp-code">EMP Code</td>
+                        <td id="td-job">Job</td>
+                        <td id="td-salary">Salary</td>
+                        <td id="td-operations"></td>
+                    </tr>
+                </thead>
+                <tbody class="table-body">
+
+                </tbody>
+            </table>
+        </td>
+    </tr>
+</table>
+
+<script src="app.js"></script>
+</body>
+</html>
